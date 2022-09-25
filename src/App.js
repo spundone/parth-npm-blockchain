@@ -29,6 +29,7 @@ function App() {
   let navigate = useNavigate();
 
   const connectToEthereum = async () => {
+    console.log("Connecting to Ethereum...");
     const provider = await detectEtherumProvider();
     const contract = await loadContract("Registry", provider);
 
